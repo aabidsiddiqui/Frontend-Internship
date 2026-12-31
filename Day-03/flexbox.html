@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+    <html lang="en">
+     <head>
+       <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+           display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #0e0000;
+            padding: 20px 40px;
+        }
+
+        .logo {
+           color: white;
+        font-size: 30px;
+        font-weight: bold;
+        }
+
+        .menu {
+              display: flex;
+              flex-direction: row;
+                gap: 20px;
+              
+        }
+
+        .menu a {
+            color: rgb(247, 5, 5);
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        @media screen and (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+       </style>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <title> MARVEL FLEXBOX WEBSITE </title>
+     </head>    
+
+     <body>
+       <nav>
+
+        <div class="logo">
+            MY WEBSITE - AABID
+        </div>
+        <div class="menu">
+            <a href="https://www.marvel.com/">HOME</a>
+            <a href="https://www.disneystore.com/franchises/marvel/?CMP=SYN-MARVELCOM:NAV_MORE">SHOP</a>
+            <a href="https://www.marvel.com/movies">MOVIES</a>
+        </div>
+
+      </nav>
+    <script src="script.js"></script>
+     </body>
+    </html>

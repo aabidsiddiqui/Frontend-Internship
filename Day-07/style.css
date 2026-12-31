@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  font-family: Arial, sans-serif;
+  color: #eef4ff;
+  background: linear-gradient(135deg, #101827, #263b59);
+}
+.container { width: min(720px, 100%); margin: 0 auto; }
+header { margin-bottom: 24px; }
+.eyebrow { color: #05b8ee; font-size: 12px; letter-spacing: 2px; font-weight: bold; }
+h1 { margin: 8px 0; font-size: clamp(32px, 6vw, 48px); }
+.subtitle { color: #bdcbe0; }
+.card {
+  margin: 16px 0;
+  padding: 22px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 16px;
+  background: rgba(255,255,255,.09);
+  box-shadow: 0 12px 30px rgba(0,0,0,.16);
+}
+h2 { margin-top: 0; }
+form { display: grid; gap: 10px; }
+label { color: #cbd8ea; font-size: 14px; }
+input {
+  width: 100%; padding: 12px 14px; border: 1px solid #728db4;
+  border-radius: 9px; color: #0350f5; background: #f7faff; font-size: 15px;
+}
+button {
+  justify-self: start; margin-top: 6px; padding: 11px 17px;
+  border: 0; border-radius: 9px; color: #082033; background: #63dcff;
+  font-weight: bold; cursor: pointer;
+}
+button:hover { filter: brightness(.92); }
+#message { min-height: 18px; color: #9ee9ff; }
+.list-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#studentCount { color: #f7f8fa; font-size: 14px; }
+#studentList { list-style: none; padding: 0; margin: 0; }
+#studentList li {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  margin-top: 10px; padding: 13px; border-radius: 10px; background: rgba(255,255,255,.1);
+}
+.student-info strong { display: block; }
+.student-info small { color: #c1cee0; }
+.remove-btn { margin: 0; color: white; background: #ff0026; }
+.concepts ul { line-height: 1.9; color: #d4e1f2; }

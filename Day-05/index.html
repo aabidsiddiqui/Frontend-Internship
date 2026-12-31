@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 05 - Local Storage Practice</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            color: #1f2937;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            width: min(100%, 440px);
+            background: white;
+            padding: 28px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,.08);
+        }
+        h1 { margin-top: 0; font-size: 25px; }
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 16px;
+            margin: 12px 0;
+        }
+        .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+        button {
+            border: 0;
+            border-radius: 8px;
+            padding: 11px 16px;
+            background: #2563eb;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover { background: #1d4ed8; }
+        button.delete { background: #dc2626; }
+        #result { min-height: 28px; margin-top: 22px; }
+        .hint { color: #64748b; font-size: 13px; line-height: 1.5; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Local Storage Practice</h1>
+        <p>Enter your name and try saving, showing, and deleting it.</p>
+
+        <label for="username">Your name</label>
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <div class="buttons">
+            <button type="button" onclick="saveName()">Save</button>
+            <button type="button" onclick="showName()">Show</button>
+            <button type="button" class="delete" onclick="deleteName()">Delete</button>
+        </div>
+
+        <h2 id="result" aria-live="polite"></h2>
+        <p class="hint">The saved name remains available after refreshing this page, until you delete it or clear browser data.</p>
+    </main>
+
+    <script>
+        function saveName() {
+            const name = document.getElementById("username").value.trim();
+
+            if (!name) {
+                document.getElementById("result").textContent = "Please enter your name first.";
+                return;
+            }
+
+            localStorage.setItem("username", name);
+            document.getElementById("result").textContent = "Name saved successfully!";
+        }
+
+        function showName() {
+            const name = localStorage.getItem("username");
+            document.getElementById("result").textContent =
+                name ? "Welcome " + name + "!" : "No name is saved yet.";
+        }
+
+        function deleteName() {
+            localStorage.removeItem("username");
+            document.getElementById("result").textContent = "Name deleted!";
+        }
+
+        // Show an existing saved name when the page loads.
+        showName();
+    </script>
+</body>
+</html>

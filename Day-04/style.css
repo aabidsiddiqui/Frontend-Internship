@@ -1,0 +1,116 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background: #84bef8;
+    color: #1e293b;
+    transition: 0.3s;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #64748b;
+}
+
+main {
+    max-width: 750px;
+    margin: auto;
+}
+
+.card {
+    background: rgb(117, 187, 212);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #2563eb;
+}
+
+button {
+    padding: 11px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+input {
+    padding: 11px;
+    border: 1px solid #f2f4f7;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #f9f9f9;
+}
+
+#nameList {
+    padding-left: 25px;
+}
+
+#nameList li {
+    margin-top: 10px;
+}
+
+.dark-mode {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.dark-mode .card {
+    background: #1e293b;
+    color: #f8fafc;
+}
+
+.dark-mode .card h2 {
+    color: #60a5fa;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

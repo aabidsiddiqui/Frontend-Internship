@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 07 - Modern JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">FRONTEND INTERNSHIP · DAY 07</p>
+      <h1>Modern JavaScript</h1>
+      <p class="subtitle">A small student dashboard to practise ES6+ features.</p>
+    </header>
+
+    <section class="card">
+      <h2>Add a student</h2>
+      <form id="studentForm">
+        <label for="studentName">Student name</label>
+        <input id="studentName" type="text" placeholder="Enter a name" required>
+        <label for="studentCourse">Course</label>
+        <input id="studentCourse" type="text" placeholder="e.g. JavaScript" required>
+        <button type="submit">Add student</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="list-heading">
+        <h2>Student list</h2>
+        <span id="studentCount">0 students</span>
+      </div>
+      <ul id="studentList"></ul>
+    </section>
+
+    <section class="card concepts">
+      <h2>Today's ES6+ concepts</h2>
+      <ul>
+        <li>Arrow functions</li>
+        <li>Template literals</li>
+        <li>Destructuring</li>
+        <li>Spread and rest operators</li>
+        <li>Default parameters</li>
+        <li>JavaScript modules</li>
+      </ul>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Day 04 - DOM</title></head>
+<body>
+    <h1 id="heading">Hello, DOM!</h1>
+    <button id="changeBtn">Change text</button>
+    <div id="output"></div>
+
+    <script>
+        const heading = document.querySelector("#heading");
+        const output = document.querySelector("#output");
+
+        document.querySelector("#changeBtn").addEventListener("click", () => {
+            heading.textContent = "You changed this with JavaScript!";
+            const message = document.createElement("p");
+            message.textContent = "This paragraph was created dynamically.";
+            output.append(message);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* Google Font */
+body {
+    margin: 0;
+    padding: 2%;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: white;
+
+    background: linear-gradient(135deg, #10172b, #29234b, #111827);
+}
+
+/* Box Model */
+* {
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+h1 {
+    color: #ff4545;
+    font-size: 2rem;
+}
+
+h2 {
+    color: rgb(255, 189, 89);
+    font-size: 1.5rem;
+}
+
+/* Glass Effect */
+header, nav, main, section, article, footer {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+/* Class Selector */
+.glass-card {
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ID Selector */
+#main-title {
+    color: #ff4545;
+    text-align: center;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover {
+    color: #ffbd59;
+}
+
+/* Form Elements */
+input, select, textarea {
+    width: 100%;
+    max-width: 350px;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #222;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b91c1c;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+}
